@@ -1,8 +1,8 @@
-2026-12-01 06:46:32 Brīdinājums: nav Shopify atslēgu — atlikums pēc publiskās 'available' pazīmes
-2026-12-01 06:46:35 OK: 141 preces, izslēgtas 11, ar bildi 141 -> salidzini-lv.xml
-2026-12-01 06:46:35   jauna prece bez curated nosaukuma: Diamond Fashion Baltas balles deju kurpes ar zemu papēdi un divkārši regulējamu platumu, sacensību kurpes jauniešiem
-2026-12-01 06:46:35   jauna prece bez curated nosaukuma: Diamond Fashion Lietota balta standartdeju kleita ar spalvām - XS - Junior II
-2026-12-01 06:46:35   jauna prece bez curated nosaukuma: Diamond Fashion Lietota rozā latīņamerikas deju sacensību kleita ar spalvām - Junior II, XS
-2026-12-01 06:46:35   jauna prece bez curated nosaukuma: Diamond Fashion Lietota melna latīņamerikas deju sacensību kleita - Junior II, XS
-2026-12-01 06:46:35   jauna prece bez curated nosaukuma: Diamond Fashion Lietota sarkana standartdeju kleita ar spalvām – XS/S - Junior II un jauniešu klase
-2026-12-01 06:46:35   jauna prece bez curated nosaukuma: Diamond Fashion Lietota melnbalta standartdeju kleita - XS/S - Junior II un jauniešu klase
+2026-12-02 06:40:55 Brīdinājums: nav Shopify atslēgu — atlikums pēc publiskās 'available' pazīmes
+2026-12-02 06:40:57 OK: 141 preces, izslēgtas 11, ar bildi 141 -> salidzini-lv.xml
+2026-12-02 06:40:57   jauna prece bez curated nosaukuma: Diamond Fashion Baltas balles deju kurpes ar zemu papēdi un divkārši regulējamu platumu, sacensību kurpes jauniešiem
+2026-12-02 06:40:57   jauna prece bez curated nosaukuma: Diamond Fashion Lietota balta standartdeju kleita ar spalvām - XS - Junior II
+2026-12-02 06:40:57   jauna prece bez curated nosaukuma: Diamond Fashion Lietota rozā latīņamerikas deju sacensību kleita ar spalvām - Junior II, XS
+2026-12-02 06:40:57   jauna prece bez curated nosaukuma: Diamond Fashion Lietota melna latīņamerikas deju sacensību kleita - Junior II, XS
+2026-12-02 06:40:57   jauna prece bez curated nosaukuma: Diamond Fashion Lietota sarkana standartdeju kleita ar spalvām – XS/S - Junior II un jauniešu klase
+2026-12-02 06:40:57   jauna prece bez curated nosaukuma: Diamond Fashion Lietota melnbalta standartdeju kleita - XS/S - Junior II un jauniešu klase
