@@ -32,3 +32,10 @@ izveido `hind-ee.xml` — igauniski (`/et/` saites), piegāde uz Igauniju kā Li
 
 - Kods: `kaina24_feed.py ee`, kategoriju tulkojumi `et_rules.py`, ET nosaukumu labojumi `et_names.json`
 - Žurnāls: `hind-log.txt`; Shopify tagi: `hind-exclude`, `hind-name:Uus nimi`
+## ChatGPT (OpenAI Business Hub)
+
+Tas pats GitHub darbs katru rītu izveido arī `chatgpt-feed.jsonl.gz` — OpenAI produktu plūsmu ChatGPT (https://developers.openai.com/commerce/specs/file-upload/products): angliski, viena rinda katram variantam (krāsa/izmērs), cena + atlaides cena, pieejamība, 41 piegādes valsts.
+
+**Saite ChatGPT Business Hub** (Products → Add products → Use a hosted URL): `https://diamondfashionweb.github.io/salidzini/chatgpt-feed.jsonl.gz`
+
+Kods: `chatgpt_feed.py`; žurnāls: `chatgpt-log.txt`. Shopify tags `chatgpt-exclude` — neiekļaut ChatGPT. Lietotās kleitas (`curated.json` → `used`) ir ar `condition: used`.
