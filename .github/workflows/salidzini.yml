@@ -32,6 +32,14 @@ jobs:
         run: |
           python kaina24_feed.py || echo "::warning::Kaina24.lt XML neizdevās"
           python kaina24_feed.py ee || echo "::warning::Hind.ee XML neizdevās"
+      - name: Ģenerē ChatGPT plūsmu (OpenAI Business Hub)
+        continue-on-error: true   # ChatGPT kļūda neaptur pārējo failu atjaunošanu
+        env:
+          SHOPIFY_STORE: ${{ secrets.SHOPIFY_STORE }}
+          SHOPIFY_CLIENT_ID: ${{ secrets.SHOPIFY_CLIENT_ID }}
+          SHOPIFY_CLIENT_SECRET: ${{ secrets.SHOPIFY_CLIENT_SECRET }}
+          SHOPIFY_ADMIN_TOKEN: ${{ secrets.SHOPIFY_ADMIN_TOKEN }}
+        run: python chatgpt_feed.py || echo "::warning::ChatGPT plūsma neizdevās"
       - name: Saglabā XML repozitorijā (GitHub Pages to publicē)
         run: |
           touch .nojekyll
@@ -39,10 +47,12 @@ jobs:
           tail -n 50 salidzini_feed.log > feed-log.txt || true
           tail -n 50 kaina24_feed.log > kaina24-log.txt || true
           tail -n 50 hind_feed.log > hind-log.txt || true
+          tail -n 50 chatgpt_feed.log > chatgpt-log.txt || true
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add salidzini-lv.xml last-run.txt feed-log.txt .nojekyll
           git add kaina24-lt.xml kaina24-log.txt || true
           git add hind-ee.xml hind-log.txt || true
+          git add chatgpt-feed.jsonl.gz chatgpt-log.txt || true
           git commit -m "XML atjaunots $(date -u +%F)" || echo "nav izmaiņu"
           git push
