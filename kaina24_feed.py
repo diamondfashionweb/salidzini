@@ -37,9 +37,9 @@ COUNTRIES = {
 CFG = COUNTRIES["lt"]
 BRAND = "Diamond Fashion"
 MAX_EXTRA_IMAGES = 4
-# Piegāde visā Baltijā vienāda (no 2026-11-27): pakomāts 2.99 € 3-4 d., ekspress 8.00 € 1-2 d.
+# Piegāde visā Baltijā vienāda (no 2026-12-03): pakomāts 2.99 € 2 d.d., ekspress 8.00 € 1-2 d.d.
 DELIVERY = {
-    "parcel_locker_delivery": ("3-4", "2.99"),
+    "parcel_locker_delivery": ("2", "2.99"),
     "home_delivery": ("1-2", "8.00"),  # ekspress
 }
 
