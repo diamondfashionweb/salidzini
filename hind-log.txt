@@ -1,2 +1,2 @@
-2026-12-03 20:57:26 Brīdinājums: nav Shopify atslēgu — pieejamība pēc publiskās 'available', bez <stock>
-2026-12-03 20:57:28 OK: 142 preces, izslēgtas 12 -> hind-ee.xml
+2026-12-03 21:14:05 Brīdinājums: nav Shopify atslēgu — pieejamība pēc publiskās 'available', bez <stock>
+2026-12-03 21:14:06 OK: 142 preces, izslēgtas 12 -> hind-ee.xml
