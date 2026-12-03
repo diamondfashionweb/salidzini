@@ -1,6 +1,54 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Diamond Fashion; Kaina24.lt; generated 2026-12-02T06:40:58+00:00 -->
+<!-- Diamond Fashion; Kaina24.lt; generated 2026-12-03T06:59:08+00:00 -->
 <products>
+<product id="16871061750105">
+<title><![CDATA[Diamond Fashion Aksominis maišelis su virvele šokių bateliams ir aksesuarams 25 × 35cm]]></title>
+<price>6.00</price>
+<condition>new</condition>
+<manufacturer><![CDATA[Diamond Fashion]]></manufacturer>
+<image_url><![CDATA[https://cdn.shopify.com/s/files/1/0841/8734/9337/files/Soft_velvet_drawstring_bag_for_dance_shoes_accessories.png?v=1796238888]]></image_url>
+<product_url><![CDATA[https://diamondfashion.co/lt/products/aksominis-uzverziamas-maiselis-sokiu-bateliu-aksesuarams-25-35cm?variant=60844440977753&utm_source=kaina24.lt&utm_medium=referral&utm_campaign=product_catalog]]></product_url>
+<category_name><![CDATA[Sportinių šokių apranga > Moterims]]></category_name>
+<description><![CDATA[Aksominis maišelis šokių bateliams ir aksesuarams su sutraukiama virvele 25 × 35 cm
+Šiek tiek prabangos jūsų šokių reikmenims. Diamond Fashion maišelis su sutraukiama virvele pasiūtas iš švelnaus, aukštos kokybės aksomo, kuris yra maloniai glotnus. Puikiai tinka šokių bateliams, aksesuarams ir kasdieniams reikmenims laikyti kartu, nesvarbu, ar vykstate į treniruotę, varžybas, ar keliaujate.
+Sutraukiama virvelė saugiai laiko visus daiktus, o juodas aksomas ir baltas Diamond Fashion logotipas suteikia elegantišką išvaizdą. Puiki dovana šokėjui arba daugkartinis dovanų maišelis ypatingai dovanai.
+Dydis: 25 × 35 cm.
+Medžiaga: švelnus aksomas, malonus liesti.
+Spalva: juoda su baltu logotipu.
+Užsegimas: sutraukiama virvelė.
+Puikiai tinka: šokių bateliams, aksesuarams, kasdieniams reikmenims ir dovanoms.]]></description>
+<delivery>
+<parcel_locker_delivery><working_days>3-4</working_days><price>2.99</price></parcel_locker_delivery>
+<home_delivery><working_days>1-2</working_days><price>8.00</price></home_delivery>
+</delivery>
+</product>
+<product id="16871033438553">
+<title><![CDATA[Diamond Fashion Sulankstomas drabužių krepšys šokių suknelėms ar kostiumams 120×60cm]]></title>
+<price>26.00</price>
+<condition>new</condition>
+<manufacturer><![CDATA[Diamond Fashion]]></manufacturer>
+<image_url><![CDATA[https://cdn.shopify.com/s/files/1/0841/8734/9337/files/Black_Diamond_Fashion_foldable_garment_bag_for_dance_dresses_and_costumes_120_60_cm..png?v=1796238247]]></image_url>
+<additional_images>
+<image><![CDATA[https://cdn.shopify.com/s/files/1/0841/8734/9337/files/Foldable_Garment_Bag_for_Dance_Dresses_Costumes.png?v=1796238353]]></image>
+<image><![CDATA[https://cdn.shopify.com/s/files/1/0841/8734/9337/files/Dance_Garment_Bag_120_60_cm_with_ziper.png?v=1796238317]]></image>
+<image><![CDATA[https://cdn.shopify.com/s/files/1/0841/8734/9337/files/Dance_Garment_Bag_120_60_cm.png?v=1796238279]]></image>
+</additional_images>
+<product_url><![CDATA[https://diamondfashion.co/lt/products/deimantais-puostas-elegantiskas-juodas-pirkiniu-krepsys-sokiams-ir-kelionems-kopija?variant=60844148883801&utm_source=kaina24.lt&utm_medium=referral&utm_campaign=product_catalog]]></product_url>
+<category_name><![CDATA[Sportinių šokių apranga > Moterims]]></category_name>
+<description><![CDATA[Sulankstomas drabužių krepšys šokių suknelėms ir kostiumams 120×60cm
+Tvarkingai laikykite šokių drabužius ir patogiai nešiokitės juos su Diamond Fashion drabužių krepšiu. Jis skirtas standartiniams šokiams skirtiems drabužiams, Lotynų Amerikos šokių aprangai, kostiumams ir pasirodymų kostiumams, padeda apsaugoti drabužius nuo dulkių ir sąlyčio su kitais daiktais namuose, vykstant į treniruotes ar varžybas.
+Krepšį galima perlenkti per pusę ir patogiai nešti už rankenų. Centrinis užtrauktukas leidžia lengvai pasiekti drabužius, o į permatomą kišenę galite įdėti kortelę su vardu, kad lengvai atpažintumėte savo krepšį sausakimšose persirengimo patalpose.
+Išskleisto krepšio matmenys: 120 × 60 cm (ilgis × plotis).
+Spalva: juoda su baltu Diamond Fashion logotipu.
+Užsegimas: centrinis užtrauktukas.
+Nešimas: sulankstomas dizainas su rankenomis.
+Papildoma detalė: permatoma kišenė.
+Praktiškas drabužių krepšys šokėjams, atlikėjams ir visiems, gabenantiems proginius drabužius.]]></description>
+<delivery>
+<parcel_locker_delivery><working_days>3-4</working_days><price>2.99</price></parcel_locker_delivery>
+<home_delivery><working_days>1-2</working_days><price>8.00</price></home_delivery>
+</delivery>
+</product>
 <product id="16430752858457">
 <title><![CDATA[Diamond Fashion Balti pramoginių šokių bateliai žema pakulne ir dvigubai reguliuojamo pločio, Jaunių varžybiniai bateliai]]></title>
 <price>68.00</price>
@@ -34,9 +82,9 @@ Ypatybės
 <price>650.00</price>
 <condition>used</condition>
 <manufacturer><![CDATA[Diamond Fashion]]></manufacturer>
-<image_url><![CDATA[https://cdn.shopify.com/s/files/1/0841/8734/9337/files/preloved-white-standard-ballroom-dress-with-feathers-xs-junior-ii-sporta-deju-apgerbs-1170242.jpg?v=1795709888]]></image_url>
+<image_url><![CDATA[https://cdn.shopify.com/s/files/1/0841/8734/9337/files/preloved-white-standard-ballroom-dress-with-feathers-xs-junior-ii-sporta-deju-apgerbs-1170242.jpg?v=1796234805]]></image_url>
 <additional_images>
-<image><![CDATA[https://cdn.shopify.com/s/files/1/0841/8734/9337/files/preloved-white-standard-ballroom-dress-with-feathers-xs-junior-ii-sporta-deju-apgerbs-1712284.jpg?v=1795709889]]></image>
+<image><![CDATA[https://cdn.shopify.com/s/files/1/0841/8734/9337/files/preloved-white-standard-ballroom-dress-with-feathers-xs-junior-ii-sporta-deju-apgerbs-1712284.jpg?v=1796234808]]></image>
 </additional_images>
 <product_url><![CDATA[https://diamondfashion.co/lt/products/preloved-white-standard-ballroom-dress-with-feathers-xs-junior-ii?variant=60730737590617&utm_source=kaina24.lt&utm_medium=referral&utm_campaign=product_catalog]]></product_url>
 <category_name><![CDATA[Sportinių šokių apranga > Vaikams > Mergaitėms]]></category_name>
@@ -66,10 +114,10 @@ Nugara: Gili V formos iškirptė nugaroje su…]]></description>
 <price>380.00</price>
 <condition>used</condition>
 <manufacturer><![CDATA[Diamond Fashion]]></manufacturer>
-<image_url><![CDATA[https://cdn.shopify.com/s/files/1/0841/8734/9337/files/preloved-pink-feather-latin-competition-dress-junior-ii-xs-sporta-deju-apgerbs-1761640.jpg?v=1795709890]]></image_url>
+<image_url><![CDATA[https://cdn.shopify.com/s/files/1/0841/8734/9337/files/preloved-pink-feather-latin-competition-dress-junior-ii-xs-sporta-deju-apgerbs-1761640.jpg?v=1796234808]]></image_url>
 <additional_images>
-<image><![CDATA[https://cdn.shopify.com/s/files/1/0841/8734/9337/files/preloved-pink-feather-latin-competition-dress-junior-ii-xs-sporta-deju-apgerbs-9815643.jpg?v=1795709890]]></image>
-<image><![CDATA[https://cdn.shopify.com/s/files/1/0841/8734/9337/files/preloved-pink-feather-latin-competition-dress-junior-ii-xs-sporta-deju-apgerbs-4355755.jpg?v=1795709890]]></image>
+<image><![CDATA[https://cdn.shopify.com/s/files/1/0841/8734/9337/files/preloved-pink-feather-latin-competition-dress-junior-ii-xs-sporta-deju-apgerbs-9815643.jpg?v=1796234810]]></image>
+<image><![CDATA[https://cdn.shopify.com/s/files/1/0841/8734/9337/files/preloved-pink-feather-latin-competition-dress-junior-ii-xs-sporta-deju-apgerbs-4355755.jpg?v=1796234811]]></image>
 </additional_images>
 <product_url><![CDATA[https://diamondfashion.co/lt/products/preloved-pink-feather-latin-dress-junior-2?variant=60729880576345&utm_source=kaina24.lt&utm_medium=referral&utm_campaign=product_catalog]]></product_url>
 <category_name><![CDATA[Sportinių šokių apranga > Vaikams > Mergaitėms]]></category_name>
@@ -103,10 +151,10 @@ Vaizdo…]]></description>
 <price>380.00</price>
 <condition>used</condition>
 <manufacturer><![CDATA[Diamond Fashion]]></manufacturer>
-<image_url><![CDATA[https://cdn.shopify.com/s/files/1/0841/8734/9337/files/preloved-black-latin-competition-dress-junior-ii-xs-sporta-deju-apgerbs-3720450.jpg?v=1795709890]]></image_url>
+<image_url><![CDATA[https://cdn.shopify.com/s/files/1/0841/8734/9337/files/preloved-black-latin-competition-dress-junior-ii-xs-sporta-deju-apgerbs-3720450.jpg?v=1796234810]]></image_url>
 <additional_images>
-<image><![CDATA[https://cdn.shopify.com/s/files/1/0841/8734/9337/files/preloved-black-latin-competition-dress-junior-ii-xs-sporta-deju-apgerbs-9740187.png?v=1795709891]]></image>
-<image><![CDATA[https://cdn.shopify.com/s/files/1/0841/8734/9337/files/preloved-black-latin-competition-dress-junior-ii-xs-sporta-deju-apgerbs-3855193.jpg?v=1795709890]]></image>
+<image><![CDATA[https://cdn.shopify.com/s/files/1/0841/8734/9337/files/preloved-black-latin-competition-dress-junior-ii-xs-sporta-deju-apgerbs-9740187.png?v=1796234810]]></image>
+<image><![CDATA[https://cdn.shopify.com/s/files/1/0841/8734/9337/files/preloved-black-latin-competition-dress-junior-ii-xs-sporta-deju-apgerbs-3855193.jpg?v=1796234812]]></image>
 </additional_images>
 <product_url><![CDATA[https://diamondfashion.co/lt/products/preloved-black-latin-competition-dress-junior-xs?variant=60728143151449&utm_source=kaina24.lt&utm_medium=referral&utm_campaign=product_catalog]]></product_url>
 <category_name><![CDATA[Sportinių šokių apranga > Vaikams > Mergaitėms]]></category_name>
@@ -137,9 +185,9 @@ Dydis ir kirpimas: Rekomenduojama šokėjoms, kurios paprastai dėvi XS. Suknel�
 <price>650.00</price>
 <condition>used</condition>
 <manufacturer><![CDATA[Diamond Fashion]]></manufacturer>
-<image_url><![CDATA[https://cdn.shopify.com/s/files/1/0841/8734/9337/files/preloved-red-standard-ballroom-dress-with-feathers-xss-junior-ii-and-youth-sporta-deju-apgerbs-5957401.png?v=1795709892]]></image_url>
+<image_url><![CDATA[https://cdn.shopify.com/s/files/1/0841/8734/9337/files/preloved-red-standard-ballroom-dress-with-feathers-xss-junior-ii-and-youth-sporta-deju-apgerbs-5957401.png?v=1796234814]]></image_url>
 <additional_images>
-<image><![CDATA[https://cdn.shopify.com/s/files/1/0841/8734/9337/files/preloved-red-standard-ballroom-dress-with-feathers-xss-junior-ii-and-youth-sporta-deju-apgerbs-7236843.png?v=1795709892]]></image>
+<image><![CDATA[https://cdn.shopify.com/s/files/1/0841/8734/9337/files/preloved-red-standard-ballroom-dress-with-feathers-xss-junior-ii-and-youth-sporta-deju-apgerbs-7236843.png?v=1796234813]]></image>
 </additional_images>
 <product_url><![CDATA[https://diamondfashion.co/lt/products/preloved-red-standard-ballroom-dress-feathers?variant=60727612834137&utm_source=kaina24.lt&utm_medium=referral&utm_campaign=product_catalog]]></product_url>
 <category_name><![CDATA[Sportinių šokių apranga > Vaikams > Mergaitėms]]></category_name>
@@ -172,9 +220,9 @@ Tinka šokėjoms,…]]></description>
 <price>850.00</price>
 <condition>used</condition>
 <manufacturer><![CDATA[Diamond Fashion]]></manufacturer>
-<image_url><![CDATA[https://cdn.shopify.com/s/files/1/0841/8734/9337/files/preloved-black-white-standard-ballroom-dress-xss-junior-ii-and-youth-sporta-deju-apgerbs-2559148.png?v=1795709893]]></image_url>
+<image_url><![CDATA[https://cdn.shopify.com/s/files/1/0841/8734/9337/files/preloved-black-white-standard-ballroom-dress-xss-junior-ii-and-youth-sporta-deju-apgerbs-2559148.png?v=1796234813]]></image_url>
 <additional_images>
-<image><![CDATA[https://cdn.shopify.com/s/files/1/0841/8734/9337/files/preloved-black-white-standard-ballroom-dress-xss-junior-ii-and-youth-sporta-deju-apgerbs-9898226.png?v=1795709893]]></image>
+<image><![CDATA[https://cdn.shopify.com/s/files/1/0841/8734/9337/files/preloved-black-white-standard-ballroom-dress-xss-junior-ii-and-youth-sporta-deju-apgerbs-9898226.png?v=1796234814]]></image>
 </additional_images>
 <product_url><![CDATA[https://diamondfashion.co/lt/products/preloved-black-white-standard-ballroom-dress?variant=60725426028889&utm_source=kaina24.lt&utm_medium=referral&utm_campaign=product_catalog]]></product_url>
 <category_name><![CDATA[Sportinių šokių apranga > Vaikams > Mergaitėms]]></category_name>
@@ -206,11 +254,11 @@ Tinka šokėjoms,…]]></description>
 <price>80.00</price>
 <condition>new</condition>
 <manufacturer><![CDATA[Diamond Fashion]]></manufacturer>
-<image_url><![CDATA[https://cdn.shopify.com/s/files/1/0841/8734/9337/files/womens-burgundy-tracksuit-diamond-fashion-sporta-deju-apgerbs-2920466.png?v=1795129579]]></image_url>
+<image_url><![CDATA[https://cdn.shopify.com/s/files/1/0841/8734/9337/files/womens-burgundy-tracksuit-diamond-fashion-sporta-deju-apgerbs-2920466.png?v=1796234819]]></image_url>
 <additional_images>
-<image><![CDATA[https://cdn.shopify.com/s/files/1/0841/8734/9337/files/womens-burgundy-tracksuit-diamond-fashion-sporta-deju-apgerbs-3628287.png?v=1795129579]]></image>
-<image><![CDATA[https://cdn.shopify.com/s/files/1/0841/8734/9337/files/womens-burgundy-tracksuit-diamond-fashion-sporta-deju-apgerbs-2406372.png?v=1795129579]]></image>
-<image><![CDATA[https://cdn.shopify.com/s/files/1/0841/8734/9337/files/womens-burgundy-tracksuit-diamond-fashion-sporta-deju-apgerbs-8491925.png?v=1795129579]]></image>
+<image><![CDATA[https://cdn.shopify.com/s/files/1/0841/8734/9337/files/womens-burgundy-tracksuit-diamond-fashion-sporta-deju-apgerbs-3628287.png?v=1796234817]]></image>
+<image><![CDATA[https://cdn.shopify.com/s/files/1/0841/8734/9337/files/womens-burgundy-tracksuit-diamond-fashion-sporta-deju-apgerbs-2406372.png?v=1796234819]]></image>
+<image><![CDATA[https://cdn.shopify.com/s/files/1/0841/8734/9337/files/womens-burgundy-tracksuit-diamond-fashion-sporta-deju-apgerbs-8491925.png?v=1796234820]]></image>
 </additional_images>
 <product_url><![CDATA[https://diamondfashion.co/lt/products/womens-burgundy-tracksuit?variant=60570492010841&utm_source=kaina24.lt&utm_medium=referral&utm_campaign=product_catalog]]></product_url>
 <category_name><![CDATA[Sportinių šokių apranga > Šokių kostiumai > Komplektai]]></category_name>
@@ -239,12 +287,12 @@ Taip. Abi dalis galima derinti su kitais treniruočių drabužiais arba laisvala
 <price>51.00</price>
 <condition>new</condition>
 <manufacturer><![CDATA[Diamond Fashion]]></manufacturer>
-<image_url><![CDATA[https://cdn.shopify.com/s/files/1/0841/8734/9337/files/womens-wide-leg-drawstring-trousers-sporta-deju-apgerbs-2745755.png?v=1795129592]]></image_url>
+<image_url><![CDATA[https://cdn.shopify.com/s/files/1/0841/8734/9337/files/womens-wide-leg-drawstring-trousers-sporta-deju-apgerbs-2745755.png?v=1796234831]]></image_url>
 <additional_images>
-<image><![CDATA[https://cdn.shopify.com/s/files/1/0841/8734/9337/files/womens-two-way-wrap-cardigan-with-long-ties-sporta-deju-apgerbs-6142880.png?v=1795129592]]></image>
-<image><![CDATA[https://cdn.shopify.com/s/files/1/0841/8734/9337/files/womens-wide-leg-drawstring-trousers-sporta-deju-apgerbs-4339815.png?v=1795129592]]></image>
-<image><![CDATA[https://cdn.shopify.com/s/files/1/0841/8734/9337/files/womens-wide-leg-drawstring-trousers-sporta-deju-apgerbs-6838896.png?v=1795129591]]></image>
-<image><![CDATA[https://cdn.shopify.com/s/files/1/0841/8734/9337/files/womens-wide-leg-drawstring-trousers-sporta-deju-apgerbs-2888648.png?v=1795129591]]></image>
+<image><![CDATA[https://cdn.shopify.com/s/files/1/0841/8734/9337/files/womens-two-way-wrap-cardigan-with-long-ties-sporta-deju-apgerbs-6142880.png?v=1796234837]]></image>
+<image><![CDATA[https://cdn.shopify.com/s/files/1/0841/8734/9337/files/womens-wide-leg-drawstring-trousers-sporta-deju-apgerbs-4339815.png?v=1796234844]]></image>
+<image><![CDATA[https://cdn.shopify.com/s/files/1/0841/8734/9337/files/womens-wide-leg-drawstring-trousers-sporta-deju-apgerbs-6838896.png?v=1796234830]]></image>
+<image><![CDATA[https://cdn.shopify.com/s/files/1/0841/8734/9337/files/womens-wide-leg-drawstring-trousers-sporta-deju-apgerbs-2888648.png?v=1796234831]]></image>
 </additional_images>
 <product_url><![CDATA[https://diamondfashion.co/lt/products/products-womens-wide-leg-drawstring-trousers?variant=60568215945561&utm_source=kaina24.lt&utm_medium=referral&utm_campaign=product_catalog]]></product_url>
 <category_name><![CDATA[Sportinių šokių apranga > Šokių kelnės]]></category_name>
@@ -269,12 +317,12 @@ Parduodama atskirai. Šiame pasiūlyme tik kelnės.]]></description>
 <price>55.00</price>
 <condition>new</condition>
 <manufacturer><![CDATA[Diamond Fashion]]></manufacturer>
-<image_url><![CDATA[https://cdn.shopify.com/s/files/1/0841/8734/9337/files/womens-two-way-wrap-cardigan-with-long-ties-sporta-deju-apgerbs-6198468.png?v=1795129591]]></image_url>
+<image_url><![CDATA[https://cdn.shopify.com/s/files/1/0841/8734/9337/files/womens-two-way-wrap-cardigan-with-long-ties-sporta-deju-apgerbs-6198468.png?v=1796234820]]></image_url>
 <additional_images>
-<image><![CDATA[https://cdn.shopify.com/s/files/1/0841/8734/9337/files/womens-two-way-wrap-cardigan-with-long-ties-sporta-deju-apgerbs-7731219.png?v=1795129591]]></image>
-<image><![CDATA[https://cdn.shopify.com/s/files/1/0841/8734/9337/files/womens-two-way-wrap-cardigan-with-long-ties-sporta-deju-apgerbs-6033793.png?v=1795129591]]></image>
-<image><![CDATA[https://cdn.shopify.com/s/files/1/0841/8734/9337/files/womens-two-way-wrap-cardigan-with-long-ties-sporta-deju-apgerbs-6560931.png?v=1795129592]]></image>
-<image><![CDATA[https://cdn.shopify.com/s/files/1/0841/8734/9337/files/womens-two-way-wrap-cardigan-with-long-ties-sporta-deju-apgerbs-4124473.png?v=1795129591]]></image>
+<image><![CDATA[https://cdn.shopify.com/s/files/1/0841/8734/9337/files/womens-two-way-wrap-cardigan-with-long-ties-sporta-deju-apgerbs-7731219.png?v=1796234821]]></image>
+<image><![CDATA[https://cdn.shopify.com/s/files/1/0841/8734/9337/files/womens-two-way-wrap-cardigan-with-long-ties-sporta-deju-apgerbs-6033793.png?v=1796234850]]></image>
+<image><![CDATA[https://cdn.shopify.com/s/files/1/0841/8734/9337/files/womens-two-way-wrap-cardigan-with-long-ties-sporta-deju-apgerbs-6560931.png?v=1796234823]]></image>
+<image><![CDATA[https://cdn.shopify.com/s/files/1/0841/8734/9337/files/womens-two-way-wrap-cardigan-with-long-ties-sporta-deju-apgerbs-4124473.png?v=1796234836]]></image>
 </additional_images>
 <product_url><![CDATA[https://diamondfashion.co/lt/products/products-womens-two-way-wrap-cardigan?variant=60568295997785&utm_source=kaina24.lt&utm_medium=referral&utm_campaign=product_catalog]]></product_url>
 <category_name><![CDATA[Sportinių šokių aksesuarai]]></category_name>
@@ -300,12 +348,12 @@ Parduodama atskirai. Šiame pasiūlyme tik kardiganas.]]></description>
 <price>44.00</price>
 <condition>new</condition>
 <manufacturer><![CDATA[Diamond Fashion]]></manufacturer>
-<image_url><![CDATA[https://cdn.shopify.com/s/files/1/0841/8734/9337/files/womens-halter-crop-top-with-t-back-sporta-deju-apgerbs-3987246.png?v=1795129586]]></image_url>
+<image_url><![CDATA[https://cdn.shopify.com/s/files/1/0841/8734/9337/files/womens-halter-crop-top-with-t-back-sporta-deju-apgerbs-3987246.png?v=1796234840]]></image_url>
 <additional_images>
-<image><![CDATA[https://cdn.shopify.com/s/files/1/0841/8734/9337/files/womens-wide-leg-drawstring-trousers-sporta-deju-apgerbs-4339815.png?v=1795129592]]></image>
-<image><![CDATA[https://cdn.shopify.com/s/files/1/0841/8734/9337/files/womens-halter-crop-top-with-t-back-sporta-deju-apgerbs-5491631.png?v=1795129586]]></image>
-<image><![CDATA[https://cdn.shopify.com/s/files/1/0841/8734/9337/files/womens-wide-leg-drawstring-trousers-sporta-deju-apgerbs-2934361.png?v=1795129592]]></image>
-<image><![CDATA[https://cdn.shopify.com/s/files/1/0841/8734/9337/files/womens-halter-crop-top-with-t-back-sporta-deju-apgerbs-1157937.png?v=1795129586]]></image>
+<image><![CDATA[https://cdn.shopify.com/s/files/1/0841/8734/9337/files/womens-wide-leg-drawstring-trousers-sporta-deju-apgerbs-4339815.png?v=1796234844]]></image>
+<image><![CDATA[https://cdn.shopify.com/s/files/1/0841/8734/9337/files/womens-halter-crop-top-with-t-back-sporta-deju-apgerbs-5491631.png?v=1796234842]]></image>
+<image><![CDATA[https://cdn.shopify.com/s/files/1/0841/8734/9337/files/womens-wide-leg-drawstring-trousers-sporta-deju-apgerbs-2934361.png?v=1796234854]]></image>
+<image><![CDATA[https://cdn.shopify.com/s/files/1/0841/8734/9337/files/womens-halter-crop-top-with-t-back-sporta-deju-apgerbs-1157937.png?v=1796234854]]></image>
 </additional_images>
 <product_url><![CDATA[https://diamondfashion.co/lt/products/products-womens-halter-crop-top?variant=60567893410137&utm_source=kaina24.lt&utm_medium=referral&utm_campaign=product_catalog]]></product_url>
 <category_name><![CDATA[Sportinių šokių aksesuarai]]></category_name>
@@ -329,12 +377,12 @@ Galimos spalvos: juoda, kreminė, šviesiai alyvinė ir rožinė.]]></descriptio
 <price>143.00</price>
 <condition>new</condition>
 <manufacturer><![CDATA[Diamond Fashion]]></manufacturer>
-<image_url><![CDATA[https://cdn.shopify.com/s/files/1/0841/8734/9337/files/womens-two-way-wrap-cardigan-with-long-ties-sporta-deju-apgerbs-6033793.png?v=1795129591]]></image_url>
+<image_url><![CDATA[https://cdn.shopify.com/s/files/1/0841/8734/9337/files/womens-two-way-wrap-cardigan-with-long-ties-sporta-deju-apgerbs-6033793.png?v=1796234850]]></image_url>
 <additional_images>
-<image><![CDATA[https://cdn.shopify.com/s/files/1/0841/8734/9337/files/womens-wide-leg-drawstring-trousers-sporta-deju-apgerbs-2934361.png?v=1795129592]]></image>
-<image><![CDATA[https://cdn.shopify.com/s/files/1/0841/8734/9337/files/womens-halter-crop-top-with-t-back-sporta-deju-apgerbs-1157937.png?v=1795129586]]></image>
-<image><![CDATA[https://cdn.shopify.com/s/files/1/0841/8734/9337/files/womens-wide-leg-drawstring-trousers-sporta-deju-apgerbs-6838896.png?v=1795129591]]></image>
-<image><![CDATA[https://cdn.shopify.com/s/files/1/0841/8734/9337/files/womens-wide-leg-drawstring-trousers-sporta-deju-apgerbs-2888648.png?v=1795129591]]></image>
+<image><![CDATA[https://cdn.shopify.com/s/files/1/0841/8734/9337/files/womens-wide-leg-drawstring-trousers-sporta-deju-apgerbs-2934361.png?v=1796234854]]></image>
+<image><![CDATA[https://cdn.shopify.com/s/files/1/0841/8734/9337/files/womens-halter-crop-top-with-t-back-sporta-deju-apgerbs-1157937.png?v=1796234854]]></image>
+<image><![CDATA[https://cdn.shopify.com/s/files/1/0841/8734/9337/files/womens-wide-leg-drawstring-trousers-sporta-deju-apgerbs-6838896.png?v=1796234830]]></image>
+<image><![CDATA[https://cdn.shopify.com/s/files/1/0841/8734/9337/files/womens-wide-leg-drawstring-trousers-sporta-deju-apgerbs-2888648.png?v=1796234831]]></image>
 </additional_images>
 <product_url><![CDATA[https://diamondfashion.co/lt/products/products-womens-three-piece-everyday-set?variant=60567212392793&utm_source=kaina24.lt&utm_medium=referral&utm_campaign=product_catalog]]></product_url>
 <category_name><![CDATA[Sportinių šokių apranga > Šokių kostiumai > Komplektai]]></category_name>
@@ -3505,6 +3553,7 @@ Juodi vyriški pramoginių šokių batai, sukurti ilgoms treniruotėms ir pakank
 <additional_images>
 <image><![CDATA[https://cdn.shopify.com/s/files/1/0841/8734/9337/files/girls-white-lace-dance-socks-ballroom-latin-sport-dance-accessories-sporta-deju-apgerbs-8990349.png?v=1779986058]]></image>
 <image><![CDATA[https://cdn.shopify.com/s/files/1/0841/8734/9337/files/girls-white-lace-dance-socks-ballroom-latin-sport-dance-accessories-sporta-deju-apgerbs-5973856.jpg?v=1779986058]]></image>
+<image><![CDATA[https://cdn.shopify.com/s/files/1/0841/8734/9337/files/IMG_5776.jpg?v=1796239605]]></image>
 </additional_images>
 <product_url><![CDATA[https://diamondfashion.co/lt/products/girls-white-lace-dance-socks-ballroom-latin-sport-dance-accessories?variant=56090446758233&utm_source=kaina24.lt&utm_medium=referral&utm_campaign=product_catalog]]></product_url>
 <category_name><![CDATA[Sportinių šokių aksesuarai > Šokių kojinės]]></category_name>
