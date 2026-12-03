@@ -86,6 +86,8 @@ def build_items(qty=None):
     names_file = HERE / CFG["names"]
     lt_names = json.loads(names_file.read_text(encoding="utf-8")) if names_file.exists() else {}
     lt = fetch_products("/" + CFG["locale"])
+    # Angļu dati kategoriju noteikšanai: tulkotais product_type (piem. "Krepšys") classify() neatpazīst
+    en = {p["id"]: p for p in fetch_products("")}
     utm = f"utm_source={CFG['utm']}&utm_medium=referral&utm_campaign=product_catalog"
     exclude = {"do-not-publish", "internal-gift", "salidzini-exclude", CFG["tag"] + "-exclude"}
     items, skipped, warn = [], [], []
@@ -120,7 +122,8 @@ def build_items(qty=None):
         if c:
             cat_lv, used = c["category"], c["used"]
         else:
-            cat_lv, used = classify(p.get("product_type", ""), p["title"], p["handle"])
+            e = en.get(p["id"], p)
+            cat_lv, used = classify(e.get("product_type", ""), e["title"], e["handle"])
         cat, unknown = CFG["category"](cat_lv)
         if unknown:
             warn.append(f"kategorija bez tulkojuma: {unknown} ({p['handle']})")
