@@ -1,1 +1,1 @@
-2026-12-04 05:39:29 OK: 1106 rindas (EN 1106); EN noliktavā 720, izslēgtas 3 preces -> chatgpt-feed.jsonl.gz
+2026-12-04 12:18:30 OK: 11060 rindas (EN 1106, LV 1106, LT 1106, ET 1106, DE 1106, PL 1106, FR 1106, ES 1106, IT 1106, RO 1106); EN noliktavā 720, izslēgtas 3 preces -> chatgpt-feed.jsonl.gz
