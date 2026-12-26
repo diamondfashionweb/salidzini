@@ -135,6 +135,11 @@ def build_items(stock=None):
     return items, skipped, new
 
 
+# Piegāde Latvijā (Shopify likmes): pakomāts 2.99; uz adresi 5.99, eksprespiegāde 8.00; līdz 4 darba dienām.
+DELIVERY_LV = [("delivery_latvija", "2.99"), ("delivery_cost_riga", "8.00"),
+               ("delivery_days_riga", "4"), ("delivery_days_latvija", "4")]
+
+
 def to_xml(items):
     out = ['<?xml version="1.0" encoding="utf-8"?>',
            f"<!-- Diamond Fashion; generated {datetime.now(timezone.utc).isoformat(timespec='seconds')} -->",
@@ -149,6 +154,7 @@ def to_xml(items):
                 "<brand>Diamond Fashion</brand>"]
         if it["ean"]:
             out.append(f"<ean>{escape(it['ean'])}</ean>")
+        out += [f"<{k}>{v}</{k}>" for k, v in DELIVERY_LV]
         out += [f"<used>{it['used']}</used>", "<adult>no</adult>", "</item>"]
     out.append("</root>")
     return "\n".join(out) + "\n"
