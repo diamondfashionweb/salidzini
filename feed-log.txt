@@ -1,16 +1,16 @@
-2026-12-26 03:55:47 Brīdinājums: nav Shopify atslēgu — atlikums pēc publiskās 'available' pazīmes
-2026-12-26 03:55:49 OK: 144 preces, izslēgtas 16, ar bildi 144 -> salidzini-lv.xml
-2026-12-26 03:55:49   jauna prece bez curated nosaukuma: Diamond Fashion Meiteņu latīņamerikas deju lakatveida svārki ar šortiem – divdaļīgi, asimetriska apakšmala
-2026-12-26 03:55:49   jauna prece bez curated nosaukuma: Diamond Fashion Meiteņu latīņamerikas deju bodijs ar tīkliņa korseti un spiedpogām apakšā
-2026-12-26 03:55:49   jauna prece bez curated nosaukuma: Diamond Fashion Meiteņu latīņamerikas deju komplekts – bodijs ar tīkliņa korseti un lakatveida svārki ar šortiem
-2026-12-26 03:55:49   jauna prece bez curated nosaukuma: Diamond Fashion Latīņamerikas deju bodijs ar tīkliņa korseti un spiedpogām apakšā
-2026-12-26 03:55:49   jauna prece bez curated nosaukuma: Diamond Fashion Latīņamerikas deju lakatveida svārki ar šortiem – divdaļīgi, asimetriska apakšmala
-2026-12-26 03:55:49   jauna prece bez curated nosaukuma: Diamond Fashion Latīņamerikas deju komplekts – bodijs ar tīkliņa korseti un lakatveida svārki ar šortiem
-2026-12-26 03:55:49   jauna prece bez curated nosaukuma: Diamond Fashion Juvenile sacensību deju kleita – bodijs ar svārkiem
-2026-12-26 03:55:49   jauna prece bez curated nosaukuma: Diamond Fashion Samta maisiņš ar savelkamu auklu deju apaviem un aksesuāriem 25 × 35cm
-2026-12-26 03:55:49   jauna prece bez curated nosaukuma: Diamond Fashion Salokāma apģērba soma deju kleitām vai tērpiem 120×60cm
-2026-12-26 03:55:49   jauna prece bez curated nosaukuma: Diamond Fashion Meiteņu baltas Juvenile sacensību deju kurpes, 3,5 cm, regulējams platums
-2026-12-26 03:55:49   jauna prece bez curated nosaukuma: Diamond Fashion Lietota balta standartdeju kleita ar spalvām - XS - Junior II
-2026-12-26 03:55:49   jauna prece bez curated nosaukuma: Diamond Fashion Lietota melna latīņamerikas deju sacensību kleita - Junior II, XS
-2026-12-26 03:55:49   jauna prece bez curated nosaukuma: Diamond Fashion Lietota sarkana standartdeju kleita ar spalvām – XS/S - Junior II un jauniešu klase
-2026-12-26 03:55:49   jauna prece bez curated nosaukuma: Diamond Fashion Mežģīņu latīņamerikas deju treniņu svārki ar iestrādātiem šortiņiem
+2026-12-26 11:13:11 Brīdinājums: nav Shopify atslēgu — atlikums pēc publiskās 'available' pazīmes
+2026-12-26 11:13:13 OK: 144 preces, izslēgtas 16, ar bildi 144 -> salidzini-lv.xml
+2026-12-26 11:13:13   jauna prece bez curated nosaukuma: Diamond Fashion Meiteņu latīņamerikas deju lakatveida svārki ar šortiem – divdaļīgi, asimetriska apakšmala
+2026-12-26 11:13:13   jauna prece bez curated nosaukuma: Diamond Fashion Meiteņu latīņamerikas deju bodijs ar tīkliņa korseti un spiedpogām apakšā
+2026-12-26 11:13:13   jauna prece bez curated nosaukuma: Diamond Fashion Meiteņu latīņamerikas deju komplekts – bodijs ar tīkliņa korseti un lakatveida svārki ar šortiem
+2026-12-26 11:13:13   jauna prece bez curated nosaukuma: Diamond Fashion Latīņamerikas deju bodijs ar tīkliņa korseti un spiedpogām apakšā
+2026-12-26 11:13:13   jauna prece bez curated nosaukuma: Diamond Fashion Latīņamerikas deju lakatveida svārki ar šortiem – divdaļīgi, asimetriska apakšmala
+2026-12-26 11:13:13   jauna prece bez curated nosaukuma: Diamond Fashion Latīņamerikas deju komplekts – bodijs ar tīkliņa korseti un lakatveida svārki ar šortiem
+2026-12-26 11:13:13   jauna prece bez curated nosaukuma: Diamond Fashion Juvenile sacensību deju kleita – bodijs ar svārkiem
+2026-12-26 11:13:13   jauna prece bez curated nosaukuma: Diamond Fashion Samta maisiņš ar savelkamu auklu deju apaviem un aksesuāriem 25 × 35cm
+2026-12-26 11:13:13   jauna prece bez curated nosaukuma: Diamond Fashion Salokāma apģērba soma deju kleitām vai tērpiem 120×60cm
+2026-12-26 11:13:13   jauna prece bez curated nosaukuma: Diamond Fashion Meiteņu baltas Juvenile sacensību deju kurpes, 3,5 cm, regulējams platums
+2026-12-26 11:13:13   jauna prece bez curated nosaukuma: Diamond Fashion Lietota balta standartdeju kleita ar spalvām - XS - Junior II
+2026-12-26 11:13:13   jauna prece bez curated nosaukuma: Diamond Fashion Lietota melna latīņamerikas deju sacensību kleita - Junior II, XS
+2026-12-26 11:13:13   jauna prece bez curated nosaukuma: Diamond Fashion Lietota sarkana standartdeju kleita ar spalvām – XS/S - Junior II un jauniešu klase
+2026-12-26 11:13:13   jauna prece bez curated nosaukuma: Diamond Fashion Mežģīņu latīņamerikas deju treniņu svārki ar iestrādātiem šortiņiem

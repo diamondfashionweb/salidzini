@@ -1,2 +1,2 @@
-2026-12-26 03:55:49 Brīdinājums: nav Shopify atslēgu — pieejamība pēc publiskās 'available', bez <stock>
-2026-12-26 03:55:49 OK: 144 preces, izslēgtas 16 -> kaina24-lt.xml
+2026-12-26 11:13:13 Brīdinājums: nav Shopify atslēgu — pieejamība pēc publiskās 'available', bez <stock>
+2026-12-26 11:13:15 OK: 144 preces, izslēgtas 16 -> kaina24-lt.xml
