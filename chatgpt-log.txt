@@ -1,1 +1,1 @@
-2027-01-01 13:04:59 OK: 12740 rindas (EN 1274, LV 1274, LT 1274, ET 1274, DE 1274, PL 1274, FR 1274, ES 1274, IT 1274, RO 1274); EN noliktavā 859, izslēgtas 3 preces -> chatgpt-feed.jsonl.gz
+2027-01-02 11:42:09 OK: 12870 rindas (EN 1287, LV 1287, LT 1287, ET 1287, DE 1287, PL 1287, FR 1287, ES 1287, IT 1287, RO 1287); EN noliktavā 874, izslēgtas 3 preces -> chatgpt-feed.jsonl.gz
